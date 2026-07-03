@@ -5,7 +5,7 @@ cask "jot" do
   url "https://github.com/vineetu/JOT-Transcribe/releases/download/v#{version}/Jot.dmg",
       verified: "github.com/vineetu/JOT-Transcribe/"
   name "Jot"
-  desc "Free, open-source, on-device dictation utility"
+  desc "On-device dictation for macOS — free for personal use"
   homepage "https://jot-transcribe.com/"
 
   livecheck do
